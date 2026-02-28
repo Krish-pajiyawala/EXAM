@@ -1,0 +1,191 @@
+.employee-bg {
+    min-height: 100vh;
+    background: linear-gradient(180deg, #f7f7f8 0%, #ffffff 100%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 50px 15px;
+}
+
+.gradient-heading {
+    color: #111;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    font-size: 2.2rem;
+    margin-bottom: 36px;
+    text-transform: uppercase;
+    border-bottom: 2px solid #e6e6e6;
+    padding-bottom: 10px;
+}
+
+.form-container {
+    background: #ffffff;
+    border: 1px solid #e6e6e6;
+    border-radius: 8px;
+    padding: 28px 24px;
+    width: 100%;
+    max-width: 560px;
+    margin: 0 auto 40px;
+    box-shadow: 0 6px 18px rgba(15,15,15,0.05);
+}
+
+.form-control {
+    background: #fff;
+    border: 1px solid #dcdcdc;
+    color: #111;
+    border-radius: 6px;
+    padding: 10px 12px;
+    width: 100%;
+    font-size: 0.95rem;
+}
+
+.form-control::placeholder {
+    color: #999;
+    opacity: 0.9;
+}
+
+.form-control:focus {
+    border-color: #999;
+    box-shadow: none;
+    background: #fff;
+    color: #111;
+    outline: none;
+}
+
+.is-invalid {
+    border-color: #d9534f !important;
+    box-shadow: none !important;
+}
+
+.placeholder-red::placeholder {
+    color: #d9534f !important;
+    font-weight: 700;
+}
+
+.glow-btn {
+    background: #111;
+    border: 1px solid #111;
+    color: #ffffff;
+    font-weight: 700;
+    padding: 12px 20px;
+    border-radius: 6px;
+    width: 100%;
+    font-size: 1.02rem;
+    margin-top: 5px;
+    text-transform: uppercase;
+}
+
+.glow-btn:hover {
+    background: #222;
+    color: #fff;
+}
+
+.employee-card {
+    background: #ffffff;
+    border: 1px solid #ececec;
+    border-radius: 10px;
+    color: #111;
+    padding: 18px 16px;
+    text-align: left;
+    min-height: 320px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    position: relative;
+}
+
+.employee-card:hover {
+    transform: none;
+    box-shadow: none;
+}
+
+.employee-avatar {
+    width: 96px;
+    height: 96px;
+    margin: 0 auto 10px;
+    border-radius: 50%;
+    border: 2px solid #f0f0f0;
+    background: #fff;
+    display: block;
+    object-fit: cover;
+}
+
+.employee-card h5 {
+    text-align: center;
+    color: #111;
+    font-weight: 700;
+    margin-bottom: 6px;
+    font-size: 1.1rem;
+}
+
+.employee-card .text-muted {
+    text-align: center;
+}
+
+.employee-info p {
+    color: #333;
+    font-size: 0.92rem;
+    margin-bottom: 6px;
+    line-height: 1.4;
+    word-break: break-word;
+}
+
+.employee-info .info-value {
+    color: #111;
+    margin-left: 6px;
+    font-weight: 600;
+}
+
+.text-truncate {
+    display: block;
+    max-width: 100%;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.employee-card .d-flex {
+    justify-content: center;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.employee-card button {
+    font-size: 0.9rem;
+    padding: 7px 14px;
+    border-radius: 6px;
+    text-transform: uppercase;
+    font-weight: 600;
+}
+
+.btn-info {
+    background-color: #17a2b8 !important;
+    border-color: #17a2b8 !important;
+}
+
+.btn-danger {
+    background-color: #dc3545 !important;
+    border-color: #dc3545 !important;
+}
+
+@media (max-width: 768px) {
+    .form-container {
+        padding: 20px;
+    }
+
+    .gradient-heading {
+        font-size: 1.6rem;
+    }
+
+    .employee-card {
+        margin-bottom: 18px;
+        min-height: unset;
+    }
+
+    .employee-avatar {
+        width: 80px;
+        height: 80px;
+    }
+}
